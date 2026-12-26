@@ -1,5 +1,14 @@
 # 🚀 Task Management Web App
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/imammularif/task-management-app/main/images/task-management-banner.png" alt="Task Management Web App" width="100%">
+</p>
+
+<p align="center">
+  <b>Plan • Organize • Achieve</b><br>
+  Responsive Task Management Web Application
+</p>
+
 A clean, interactive, and responsive Task Management web application engineered to demonstrate foundational frontend architecture, modern styling, and core software development workflows.
 
 ![HTML](https://img.shields.io/badge/HTML-5-orange)
